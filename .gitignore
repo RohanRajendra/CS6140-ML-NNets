@@ -227,7 +227,7 @@ agents/
 
 # HW6: saved training runs and archives (too large for GitHub)
 hw6/hw6_runs/
-hw6/colab/hw6_runs/
+hw6/**/hw6_runs/
 hw6/colab/hw6_runs.zip
 hw6/**/hw6_seq2seq.pt
 hw6/hw6_seq2seq_dev.pt
